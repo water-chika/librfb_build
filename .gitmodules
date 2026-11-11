@@ -30,7 +30,7 @@
 	url = https://github.com/water-chika/drm_xxxx
 [submodule "remote-media"]
 	path = remote-media
-	url = /mnt/repos/remote-media
+	url = https://github.com/water-chika/remote-media
 [submodule "build_helper"]
 	path = build_helper
-	url = ssh://git@ssh.github.com/water-chika/build_helper
+	url = https://github.com/water-chika/build_helper
